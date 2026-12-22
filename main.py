@@ -5,6 +5,7 @@ Writes one line (91 characters, inside the 1-100 gate) to
 three required things: the time (3 a.m.), the place in the
 room (by the bedroom fan) and the bite spot (the left
 ankle) -- chosen so every slap lands at the wrong address.
+Revised after a local run: 91 characters, under the gate.
 """
 
 import os
